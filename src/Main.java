@@ -1,8 +1,8 @@
-
 import java.awt.Color;
 import java.awt.Font;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
+import javax.swing.JTextField;
 
 public class Main {
 
@@ -16,15 +16,32 @@ public class Main {
         frame.getContentPane().setBackground(Color.GRAY);
 
         JLabel label = new JLabel();
-        label.setText("Please choose the knowledge you want:");
-        label.setBounds(150, 50, 400, 50);
+        label.setText("Please enter your name and ID:");
+        label.setBounds(200, 50, 500, 100);
         label.setHorizontalTextPosition(JLabel.CENTER);
 		label.setVerticalTextPosition(JLabel.TOP);
-		label.setForeground(new Color(0x00FF00));
-		label.setFont(new Font("MV Boli",Font.PLAIN,20));
+		label.setForeground(new Color(0x123456));
+        label.setFont(new Font("normal",Font.BOLD,20));//////Font changed
 
-        frame.add(label);
-        frame.setVisible(true);
+        JLabel nameLabel = new JLabel("Name:");
+        nameLabel.setBounds(200,150,100,30);
+
+        JTextField nameField = new JTextField();
+        nameField.setBounds(300,150,150,30);
+
+        JLabel idLabel = new JLabel("ID:");
+    idLabel.setBounds(200,200,100,30);
+
+    JTextField idField = new JTextField();
+    idField.setBounds(300,200,150,30);
+
+    frame.add(nameLabel);
+    frame.add(nameField);
+    frame.add(idLabel);
+    frame.add(idField);
+
+    frame.add(label);
+    frame.setVisible(true);
     }
 
 }
