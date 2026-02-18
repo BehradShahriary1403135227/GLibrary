@@ -1,5 +1,6 @@
 import java.awt.Color;
 import java.awt.Font;
+import javax.swing.JButton;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
 import javax.swing.JTextField;
@@ -40,7 +41,12 @@ public class Main {
     frame.add(idLabel);
     frame.add(idField);
 
+    JButton button = new JButton();
+    button.setText("continue");
+    button.setBounds(250,250,100,50);
+
     frame.add(label);
+    frame.add(button);
     frame.setVisible(true);
     }
 
