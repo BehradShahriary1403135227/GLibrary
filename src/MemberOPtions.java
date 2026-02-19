@@ -29,22 +29,18 @@ public class MemberOPtions {
         frame.setTitle(this.Name);
         frame.setSize(700,500);
 		frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-		frame.setLayout(new FlowLayout(FlowLayout.LEFT,100,50));
+		frame.setLayout(new FlowLayout(FlowLayout.CENTER,20,20));
 		
         JLabel label = new JLabel();
         label.setText("Hello" + this.Name + ".Please select the knowledge you want:");
 
-        frame.setLayout(new FlowLayout(FlowLayout.RIGHT,100,50));
         JPanel panel1 = new JPanel();
-		panel1.setPreferredSize(new Dimension(300,250));
-		panel1.setBackground(Color.LIGHT_GRAY);
-		panel1.setLayout(new FlowLayout());
+        panel1.setPreferredSize(new Dimension(300,250));
+        panel1.setBackground(Color.LIGHT_GRAY);
 
-        frame.setLayout(new FlowLayout(FlowLayout.RIGHT,100,50));
         JPanel panel2 = new JPanel();
-		panel2.setPreferredSize(new Dimension(300,250));
-		panel2.setBackground(Color.LIGHT_GRAY);
-		panel2.setLayout(new FlowLayout());
+        panel2.setPreferredSize(new Dimension(300,250));
+        panel2.setBackground(Color.LIGHT_GRAY);
 
         JButton b1 = new JButton("Mathematic");
         JButton b2 = new JButton("Exprimental sience");
@@ -55,6 +51,7 @@ public class MemberOPtions {
 		panel1.add(b3);
 		
 		frame.add(panel1);
+        frame.add(panel2);
 		frame.setVisible(true);
 
     }
