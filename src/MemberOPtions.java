@@ -9,21 +9,11 @@ import javax.swing.JPanel;
 
 public class MemberOPtions {
 
-    private JFrame frame;
-    private JLabel label;
-    private JButton b1;
-    private JButton b2;
-    private JButton b3;
-    private JPanel panel;
-    private String Name;
+    protected String Name;
 
     public MemberOPtions()
     {
-        this.frame = new JFrame();
-        this.label = new JLabel();
-        this.b1 = new JButton("Mathematics");
-        this.b2 = new JButton("Experimental science");
-        this.b3 = new JButton("Physics");
+        this.Name = "";
     }
 
     public void Set(String n)
@@ -35,20 +25,34 @@ public class MemberOPtions {
     {
         Set(name);
 
+        JFrame frame = new JFrame();
         frame.setSize(700,500);
 		frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-		frame.setLayout(new FlowLayout(FlowLayout.CENTER,100,50));
+		frame.setLayout(new FlowLayout(FlowLayout.LEFT,100,50));
 		
-		JPanel panel = new JPanel();
-		panel.setPreferredSize(new Dimension(300,250));
-		panel.setBackground(Color.LIGHT_GRAY);
-		panel.setLayout(new FlowLayout());
+        JLabel label = new JLabel();
+        label.setText("Hello" + this.Name + ".Please select the knowledge you want:");
+
+        JPanel panel1 = new JPanel();
+		panel1.setPreferredSize(new Dimension(300,250));
+		panel1.setBackground(Color.LIGHT_GRAY);
+		panel1.setLayout(new FlowLayout());
+
+        frame.setLayout(new FlowLayout(FlowLayout.RIGHT,100,50));
+        JPanel panel2 = new JPanel();
+		panel2.setPreferredSize(new Dimension(300,250));
+		panel2.setBackground(Color.LIGHT_GRAY);
+		panel2.setLayout(new FlowLayout());
+
+        JButton b1 = new JButton("Mathematic");
+        JButton b2 = new JButton("Exprimental sience");
+        JButton b3 = new JButton("Physics");
+
+		panel1.add(b1);
+		panel1.add(b2);
+		panel1.add(b3);
 		
-		panel.add(b1);
-		panel.add(b2);
-		panel.add(b3);
-		
-		frame.add(panel);
+		frame.add(panel1);
 		frame.setVisible(true);
 
     }
