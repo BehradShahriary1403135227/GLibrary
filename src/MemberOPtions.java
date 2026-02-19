@@ -1,4 +1,7 @@
 
+import java.awt.Color;
+import java.awt.Dimension;
+import java.awt.FlowLayout;
 import javax.swing.JButton;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
@@ -18,9 +21,9 @@ public class MemberOPtions {
     {
         this.frame = new JFrame();
         this.label = new JLabel();
-        this.b1 = new JButton();
-        this.b2 = new JButton();
-        this.b3 = new JButton();
+        this.b1 = new JButton("Mathematics");
+        this.b2 = new JButton("Experimental science");
+        this.b3 = new JButton("Physics");
     }
 
     public void Set(String n)
@@ -32,11 +35,21 @@ public class MemberOPtions {
     {
         Set(name);
 
-        this.frame.setLayout(null);
-        this.frame.setTitle(this.Name);
-        this.frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-        this.frame.setSize(700,500);
-        frame.setVisible(true);
+        frame.setSize(700,500);
+		frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+		frame.setLayout(new FlowLayout(FlowLayout.CENTER,100,50));
+		
+		JPanel panel = new JPanel();
+		panel.setPreferredSize(new Dimension(300,250));
+		panel.setBackground(Color.LIGHT_GRAY);
+		panel.setLayout(new FlowLayout());
+		
+		panel.add(b1);
+		panel.add(b2);
+		panel.add(b3);
+		
+		frame.add(panel);
+		frame.setVisible(true);
 
     }
 
