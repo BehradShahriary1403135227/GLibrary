@@ -26,6 +26,7 @@ public class MemberOPtions {
         Set(name);
 
         JFrame frame = new JFrame();
+        frame.setTitle(this.Name);
         frame.setSize(700,500);
 		frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		frame.setLayout(new FlowLayout(FlowLayout.LEFT,100,50));
@@ -33,6 +34,7 @@ public class MemberOPtions {
         JLabel label = new JLabel();
         label.setText("Hello" + this.Name + ".Please select the knowledge you want:");
 
+        frame.setLayout(new FlowLayout(FlowLayout.RIGHT,100,50));
         JPanel panel1 = new JPanel();
 		panel1.setPreferredSize(new Dimension(300,250));
 		panel1.setBackground(Color.LIGHT_GRAY);
