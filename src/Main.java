@@ -1,5 +1,6 @@
 import java.awt.Color;
 import java.awt.Font;
+import java.io.*;
 import javax.swing.JButton;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
@@ -7,7 +8,7 @@ import javax.swing.JTextField;
 
 public class Main {
 
-    public static void main(String[] args) {
+    public static void main(String[] args)throws FileNotFoundException {
         //--------------------- set JFrame -------------------//
         JFrame frame = new JFrame();
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
@@ -45,6 +46,20 @@ public class Main {
     JButton button = new JButton();
     button.setText("continue");
     button.setBounds(250,250,100,50);
+    button.addActionListener(e ->{
+    
+    String name = nameField.getText();
+    String ID = idField.getText();
+    try{
+    File file = new File("D:\\Downloads\\Member no "+ID+".txt");
+    PrintWriter outfile = new PrintWriter(file);
+    outfile.print("Membername: "+name);
+    outfile.print("\nMember ID: "+ID);
+    outfile.close();
+            } catch (FileNotFoundException ex) {
+                ex.printStackTrace();
+
+    }});
     //--------------------- set JButton -------------------//
 
 
