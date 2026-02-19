@@ -56,6 +56,9 @@ public class Main {
     outfile.print("Membername: "+name);
     outfile.print("\nMember ID: "+ID);
     outfile.close();
+    frame.dispose();
+    MemberOPtions M = new MemberOPtions();
+    M.Options(name);
             } catch (FileNotFoundException ex) {
                 ex.printStackTrace();
 
