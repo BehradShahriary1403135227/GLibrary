@@ -29,7 +29,7 @@ public class MemberOPtions {
         frame.setTitle(this.Name);
         frame.setSize(700,500);
 		frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-		frame.setLayout(new FlowLayout(FlowLayout.CENTER,20,20));
+		frame.setLayout(new FlowLayout(FlowLayout.CENTER,20,100));
 		
         JLabel label = new JLabel();
         label.setText("Hello" + this.Name + ".Please select the knowledge you want:");
@@ -45,10 +45,20 @@ public class MemberOPtions {
         JButton b1 = new JButton("Mathematic");
         JButton b2 = new JButton("Exprimental sience");
         JButton b3 = new JButton("Physics");
+        JButton b4 = new JButton("Chemistry");
+        JButton b5 = new JButton("Technology");
+        JButton b6 = new JButton("philosophy");
+        JButton b7 = new JButton("History");
+        JButton b8 = new JButton("Art");
 
 		panel1.add(b1);
 		panel1.add(b2);
 		panel1.add(b3);
+        panel1.add(b4);
+        panel1.add(b5);
+        panel1.add(b6);
+        panel1.add(b7);
+        panel1.add(b8);
 		
 		frame.add(panel1);
         frame.add(panel2);
